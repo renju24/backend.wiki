@@ -54,18 +54,18 @@ API-метод: POST https://renju24.com/api/v1/sign_up
 
 Возможные коды ошибок и их описания:
 ```
-Код 100 (invalid JSON body)             Неправильное тело запроса. Ошибка на стороне приложения или сайта.
-Код 101 (internal server error)         Внутреняя ошибка сервера (например, если база данных упала).
-Код 200 (username is required)          Забыли прислать username.
-Код 201 (username is already taken)     Username уже занят.
-Код 202 (email is required)             Забыли прислать email.
-Код 203 (email is already taken)        Email уже занят.
-Код 204 (password is required)          Забыли прислать пароль.
-Код 205 (repeated_password is required) Забыли прислать повторный пароль.
-Код 206 (invalid username length)       Невалидная длина username. Разрешено от 4 до 32.
-Код 207 (invalid email)                 Невалидный email.
-Код 208 (invalid email length)          Невалидная длина email. Разрешено от 5 до 84.
-Код 209 (invalid password length)       Невалидная длина пароля. Разрешено от 8 до 64.
+Код 100 (invalid JSON body)             Неправильный JSON в теле запроса. Ошибка на стороне приложения или сайта.
+Код 101 (internal server error)         Ошибка на стороне сервера (например, если база данных упала).
+Код 200 (username is required)          При регистрации не прислали username.
+Код 202 (email is required)             При регистрации не прислали email.
+Код 204 (password is required)          При регистрации не прислали пароль.
+Код 205 (repeated_password is required) При регистрации не прислали повторный пароль.
+Код 201 (username is already taken)     Пользователь с таким username уже зарегистрирован.
+Код 203 (email is already taken)        Пользователь с таким email уже зарегистрирован.
+Код 206 (invalid username length)       Невалидная длина username. Разрешено от 4 до 32 символов.
+Код 207 (invalid email)                 Невалидный email. Например, если не содержит символ @.
+Код 208 (invalid email length)          Невалидная длина email. Разрешено от 5 до 84 символов.
+Код 209 (invalid password length)       Невалидная длина пароля. Разрешено от 8 до 64 символов.
 Код 210 (invalid password character)    Пароль содержит недопустимые символы. Разрешены только латиница и цифры.
 Код 211 (missing letter character)      Пароль должен содержать хотя бы одну букву.
 Код 214 (missing digit character)       Пароль должен содержать хотя бы одну цифру.
