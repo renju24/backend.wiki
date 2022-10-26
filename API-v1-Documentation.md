@@ -30,7 +30,7 @@ error - объект ошибки, который содержит числов�
 
 ### Метод регистрации
 
-API-метод: POST https://renju24.com/api/v1/sign_up
+```POST https://renju24.com/api/v1/sign_up```
 
 Тело запроса (JSON):
 ```json
@@ -73,7 +73,7 @@ API-метод: POST https://renju24.com/api/v1/sign_up
 ```
 ### Метод авторизации (вход)
 
-API-метод: POST https://renju24.com/api/v1/sign_in
+```POST https://renju24.com/api/v1/sign_in```
 
 Тело запроса (JSON):
 ```json
