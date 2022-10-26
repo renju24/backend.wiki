@@ -71,3 +71,29 @@ API-метод: POST https://renju24.com/api/v1/sign_up
 Код 214 (missing digit character)       Пароль должен содержать хотя бы одну цифру.
 Код 215 (passwords are not equal)       Пароли не совпадают.
 ```
+### Метод регистрации
+
+API-метод: POST https://renju24.com/api/v1/sign_in
+
+Тело запроса (JSON):
+```json
+{
+	"login": "username или email",
+	"password": "пароль"
+}
+```
+Тело ответа (JSON):
+```json
+{
+	"status": 1,
+	"token": "<JWT_TOKEN>"
+}
+```
+
+Возможные коды ошибок и их описания:
+```
+Код 100 (invalid JSON body)     Неправильный JSON в теле запроса. Ошибка на стороне приложения или сайта.
+Код 101 (internal server error) Ошибка на стороне сервера (например, если база данных упала).
+Код 103 (invalid credentials)   Неправильный пароль.
+Код 105 (user not found)        Пользователь с таким логином не найден.
+```
