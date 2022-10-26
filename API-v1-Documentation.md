@@ -71,7 +71,7 @@ API-метод: POST https://renju24.com/api/v1/sign_up
 Код 214 (missing digit character)       Пароль должен содержать хотя бы одну цифру.
 Код 215 (passwords are not equal)       Пароли не совпадают.
 ```
-### Метод регистрации
+### Метод авторизации (вход)
 
 API-метод: POST https://renju24.com/api/v1/sign_in
 
