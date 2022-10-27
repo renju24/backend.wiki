@@ -118,4 +118,11 @@ HTTP REST API будет использоваться только для сле
 ```PONG```
 
 # WebSocket API
-После получения <JWT_TOKEN> пользователя, можно подключаться к WebSocket сессии.
+
+Сервер написан с использованием библиотеки [centrifuge](https://github.com/centrifugal/centrifuge).
+
+Поэтому для общения с сервером по протоколу WebSocket нужно использовать следующие библиотеки:
+
+Для фронта https://github.com/centrifugal/centrifuge-js
+
+Для Android https://github.com/centrifugal/centrifuge-java
