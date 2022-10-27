@@ -128,3 +128,7 @@ HTTP REST API будет использоваться только для сле
 Для фронта https://github.com/centrifugal/centrifuge-js
 
 Для Android https://github.com/centrifugal/centrifuge-java
+
+Изучение библиотек займет 1-2 дня. По всем непонятным вопросам обращаться к Арману.
+
+TODO: добавить документацию WebSocket RPC методов.
