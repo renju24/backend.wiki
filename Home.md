@@ -1,7 +1,7 @@
 # Общая информация
 Backend состоит из:
 1. HTTP REST API ```https://renju24.com/api/v1/<api_method>```
-2. WebSocket-сервер ```wss://renju24.com/connection/websocket```
+2. WebSocket-сервера ```wss://renju24.com/connection/websocket```
 
 HTTP REST API будет использоваться только для следующих задач:
 1. Регистрация: ```POST https://renju24.com/api/v1/sign_up```
