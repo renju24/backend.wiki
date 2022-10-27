@@ -47,13 +47,7 @@ HTTP REST API будет использоваться только для сле
 ```json
 {
 	"status": 1,
-	"token": "<JWT_TOKEN>",
-	"user": {
-		"id": 1,
-		"username": "user1",
-		"email": "user1@gmail.com",
-		"ranking": 400
-	}
+	"token": "<JWT_TOKEN>"
 }
 ```
 Полученный JWT_TOKEN нужно надежно сохранить в мобильном приложении. В дальнейшем он потребуется для подключения к WebSocket серверу.
@@ -94,13 +88,7 @@ HTTP REST API будет использоваться только для сле
 ```json
 {
 	"status": 1,
-	"token": "<JWT_TOKEN>",
-	"user": {
-		"id": 1,
-		"username": "user1",
-		"email": "user1@gmail.com",
-		"ranking": 400
-	}
+	"token": "<JWT_TOKEN>"
 }
 ```
 
