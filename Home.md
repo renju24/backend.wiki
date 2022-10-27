@@ -8,7 +8,7 @@ HTTP REST API будет использоваться только для сле
 
 После успешной регистрации/авторизации нужно будет установить WebSocket-соединение с сервером и дальше общаться через него.
 
-Смотреть раздел [WebSocket API](https://github.com/renju24/backend/wiki/Home/#websocket-api).
+Смотреть раздел [WebSocket API](https://github.com/renju24/backend/wiki#websocket-api).
 
 ### Обработка ошибок от сервера
 Если API вернул HTTP статус код != 200, значит в теле ответа всегда будет лежать объект ошибки в виде JSON:
