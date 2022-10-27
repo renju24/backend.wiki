@@ -1,4 +1,4 @@
-# HTTP REST API
+# Общая информация
 Backend состоит из:
 1. HTTP REST API ```https://renju24.com/api/v1/<api_method>```
 2. WebSocket-сервер ```wss://renju24.com/connection/websocket```
@@ -12,6 +12,7 @@ HTTP REST API будет использоваться только для сле
 
 Смотреть раздел [WebSocket API](https://github.com/renju24/backend/wiki#websocket-api).
 
+# Документация HTTP REST API
 ### Обработка ошибок от сервера
 Если API вернул HTTP статус код != 200, значит в теле ответа всегда будет лежать объект ошибки в виде JSON:
 ```json
@@ -119,7 +120,7 @@ HTTP REST API будет использоваться только для сле
 Успешный ответ от сервера (Строка):
 ```PONG```
 
-# WebSocket API
+# Документация WebSocket API
 
 Сервер написан с использованием библиотеки [centrifuge](https://github.com/centrifugal/centrifuge).
 
