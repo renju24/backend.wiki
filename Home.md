@@ -62,7 +62,7 @@ HTTP REST API используется только для следующих з
 
 ```POST https://renju24.com/api/v1/sign_up```
 
-Тело запроса (JSON):
+#### Запрос
 ```json
 {
 	"username": "username",
@@ -71,7 +71,7 @@ HTTP REST API используется только для следующих з
 	"repeated_password": "password1"
 }
 ```
-Успешный ответ от сервера (JSON):
+#### Ответ
 ```json
 {
 	"token": "TOKEN"
