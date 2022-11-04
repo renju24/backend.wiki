@@ -163,8 +163,8 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 	"email": "user2@gmail.com",
 	"ranking": 400
 }
-## RPC методы.
 ```
+## RPC методы.
 ### Получение информации о пользователе
 Метод ```get_user```
 #### Описание
