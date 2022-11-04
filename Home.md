@@ -45,7 +45,7 @@ HTTP REST API используется только для следующих з
 Код 410 (repeated_password is required)  При регистрации не прислали повторный пароль.
 
 Код 406 (username is already taken)      Пользователь с таким username уже зарегистрирован.
-Код 407 (email is already taken)         Пользователь с таким email уже зарегистрирован.
+Код 408 (email is already taken)         Пользователь с таким email уже зарегистрирован.
 
 Код 411 (invalid username length)        Невалидная длина username. Разрешено от 4 до 32 символов.
 Код 412 (invalid email)                  Невалидный email. Например, если не содержит символ @.
