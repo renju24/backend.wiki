@@ -223,6 +223,30 @@ RPC метод ```find_users```
 	]
 }
 ```
+### Получение топ 10 игроков
+RPC метод ```top_10```
+Ответ (JSON):
+```json
+{
+	"users": [
+		{
+			"id": 3,
+			"username": "user3",
+			"ranking": 700
+		},
+		{
+			"id": 1,
+			"username": "user1",
+			"ranking": 350
+		},
+		{
+			"id": 2,
+			"username": "great_user",
+			"ranking": 280
+		}
+	]
+}
+```
 ### Вызов пользователя на игру
 RPC метод ```call_for_game```
 
