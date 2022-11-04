@@ -191,7 +191,7 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 Код 107 (bad request)           Плохой запрос (ошибка на стороне фронта или мобильного приложения).
 
 Код 401 (username is required)  Не прислали username.
-Код 416 (user not found)        Пользователь с таким логином не найден.
+Код 416 (user not found)        Пользователь с таким username не найден.
 ```
 ### Получение истории партий
 Метод ```game_history```
