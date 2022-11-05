@@ -45,33 +45,33 @@ HTTP REST API используется только для следующих з
 		{
 			"name": "google",
 			"web": {
-				"picture": "picture_google_web.png"
+				"image": "picture_google_web.png"
 				"url": "https://renju24.com/api/v1/oauth2/web/google"
 			},
 			"android": {
-				"picture": "picture_google_android.png"
+				"image": "picture_google_android.png"
 				"url": "https://renju24.com/api/v1/oauth2/android/google"
 			}
 		},
 		{
 			"name": "yandex",
 			"web": {
-				"picture": "picture_yandex_web.png"
+				"image": "picture_yandex_web.png"
 				"url": "https://renju24.com/api/v1/oauth2/web/yandex"
 			},
 			"android": {
-				"picture": "picture_yandex_android.png"
+				"image": "picture_yandex_android.png"
 				"url": "https://renju24.com/api/v1/oauth2/android/yandex"
 			}
 		},
 		{
 			"name": "github",
 			"web": {
-				"picture": "picture_github_web.png"
+				"image": "picture_github_web.png"
 				"url": "https://renju24.com/api/v1/oauth2/web/github"
 			},
 			"android": {
-				"picture": "picture_github_android.png"
+				"image": "picture_github_android.png"
 				"url": "https://renju24.com/api/v1/oauth2/android/github"
 			}
 		}
