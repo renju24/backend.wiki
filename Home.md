@@ -16,15 +16,20 @@ HTTP REST API используется только для следующих з
 #### Поддерживаемые платформы
 1. Google
 2. Яндекс
+3. GitHub
 
 #### Общая информация
 Ссылка на OAuth2 авторизацию выглядит так: ```https://renju24.com/api/v1/oauth2/<platform>/<service>```
 
-Например:
-1. Через Google на сайте: ```GET https://renju24.com/api/v1/oauth2/web/google```
-2. Через Яндекс на сайте: ```GET https://renju24.com/api/v1/oauth2/web/yandex```
-3. Через Google на Android: ```GET https://renju24.com/api/v1/oauth2/android/google```
-4. Через Яндекс на Android: ```GET https://renju24.com/api/v1/oauth2/android/yandex```
+Например на сайте:
+1. Через Google: ```GET https://renju24.com/api/v1/oauth2/web/google```
+2. Через Яндекс: ```GET https://renju24.com/api/v1/oauth2/web/yandex```
+3. Через GitHub: ```GET https://renju24.com/api/v1/oauth2/web/github```
+
+В Android-приложении:
+1. Через Google: ```GET https://renju24.com/api/v1/oauth2/android/google```
+2. Через Яндекс: ```GET https://renju24.com/api/v1/oauth2/android/yandex```
+2. Через GitHub: ```GET https://renju24.com/api/v1/oauth2/android/github```
 
 Вся логика авторизации происходит на стороне бекенда.
 
