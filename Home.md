@@ -23,16 +23,6 @@ HTTP REST API используется для следующих задач:
 4. GitHub
 
 #### Общая информация
-Ссылка на OAuth2 авторизацию выглядит так: ```https://renju24.com/api/v1/oauth2/<platform>/<service>```
-
-Примеры URL для авторизации на сайте:
-1. Через Google: ```https://renju24.com/api/v1/oauth2/web/google```
-2. Через Яндекс: ```https://renju24.com/api/v1/oauth2/web/yandex```
-
-Примеры URL для авторизации в Android-приложении:
-1. Через Google: ```https://renju24.com/api/v1/oauth2/android/google```
-2. Через Яндекс: ```https://renju24.com/api/v1/oauth2/android/yandex```
-
 Вся логика авторизации происходит на стороне бекенда.
 
 Все, что нужно сделать на клиенте или на сайте - это показать кнопку, которая при нажатии будет вести на одну из ссылок выше.
