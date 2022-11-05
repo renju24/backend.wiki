@@ -17,20 +17,19 @@ HTTP REST API используется для следующих задач:
 #### Поддерживаемые платформы
 1. Google
 2. Яндекс
-3. GitHub
+3. VK
+4. GitHub
 
 #### Общая информация
 Ссылка на OAuth2 авторизацию выглядит так: ```https://renju24.com/api/v1/oauth2/<platform>/<service>```
 
-Например на сайте:
+Примеры URL для авторизации на сайте:
 1. Через Google: ```https://renju24.com/api/v1/oauth2/web/google```
 2. Через Яндекс: ```https://renju24.com/api/v1/oauth2/web/yandex```
-3. Через GitHub: ```https://renju24.com/api/v1/oauth2/web/github```
 
-В Android-приложении:
+Примеры URL для авторизации в Android-приложении:
 1. Через Google: ```https://renju24.com/api/v1/oauth2/android/google```
 2. Через Яндекс: ```https://renju24.com/api/v1/oauth2/android/yandex```
-2. Через GitHub: ```https://renju24.com/api/v1/oauth2/android/github```
 
 Вся логика авторизации происходит на стороне бекенда.
 
@@ -79,7 +78,18 @@ HTTP REST API используется для следующих задач:
 				"image": "picture_github_android.png"
 				"url": "https://renju24.com/api/v1/oauth2/android/github"
 			}
-		}
+		},
+		{
+			"name": "vk",
+			"web": {
+				"image": "picture_vk_web.png"
+				"url": "https://renju24.com/api/v1/oauth2/web/vk"
+			},
+			"android": {
+				"image": "picture_vk_android.png"
+				"url": "https://renju24.com/api/v1/oauth2/android/vk"
+			}
+		},
 	]
 }
 ```
