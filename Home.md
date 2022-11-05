@@ -6,7 +6,8 @@ Backend состоит из:
 HTTP REST API используется только для следующих задач:
 1. Регистрация: ```POST https://renju24.com/api/v1/sign_up```
 2. Авторизация: ```POST https://renju24.com/api/v1/sign_in```
-3. Пинг серера: ```GET https://renju24.com/api/v1/ping```
+3. OAuth2 ```GET https://renju24.com/api/v1/oauth2/<platform>/<service>```
+4. Пинг серера: ```GET https://renju24.com/api/v1/ping```
 
 После успешной регистрации/авторизации нужно будет установить WebSocket-соединение с сервером и дальше общаться через него.
 
