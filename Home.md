@@ -18,13 +18,13 @@ HTTP REST API используется только для следующих з
 2. Яндекс
 
 #### Общая информация
-Ссылка на OAuth2 авторизацию выглядит так: ```https://renju24.com/api/v1/oauth2/login/<platform>/<service>```
+Ссылка на OAuth2 авторизацию выглядит так: ```https://renju24.com/api/v1/oauth2/<platform>/<service>```
 
 Например:
-1. Через Google на сайте: ```GET https://renju24.com/api/v1/oauth2/login/web/google```
-2. Через Яндекс на сайте: ```GET https://renju24.com/api/v1/oauth2/login/web/yandex```
-3. Через Google на Android: ```GET https://renju24.com/api/v1/oauth2/login/android/google```
-4. Через Яндекс на Android: ```GET https://renju24.com/api/v1/oauth2/login/android/yandex```
+1. Через Google на сайте: ```GET https://renju24.com/api/v1/oauth2/web/google```
+2. Через Яндекс на сайте: ```GET https://renju24.com/api/v1/oauth2/web/yandex```
+3. Через Google на Android: ```GET https://renju24.com/api/v1/oauth2/android/google```
+4. Через Яндекс на Android: ```GET https://renju24.com/api/v1/oauth2/android/yandex```
 
 Вся логика авторизации происходит на стороне бекенда.
 
