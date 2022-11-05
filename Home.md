@@ -36,7 +36,52 @@ HTTP REST API используется только для следующих з
 Все, что нужно сделать на клиенте или на сайте - это показать кнопку, которая при нажатии будет вести на одну из ссылок выше.
 
 Когда пользователь перейдет по ссылке выше, запустится процесс авторизации и если все пройдет гладко, произойдет редирект либо на сайт, либо в приложение в зависимости от платформы.
-
+### Получение доступных сервисов OAuth2 авторизации:
+```GET https://renju24.com/api/v1/oauth2/services```
+#### Ответ
+```json
+{
+	"services": [
+		{
+			"name": "google",
+			"web": {
+				"picture": "picture_google_web.png"
+				"url": "https://renju24.com/api/v1/oauth2/web/google"
+			},
+			"android": {
+				"picture": "picture_google_android.png"
+				"url": "https://renju24.com/api/v1/oauth2/android/google"
+			}
+		},
+		{
+			"name": "yandex",
+			"web": {
+				"picture": "picture_yandex_web.png"
+				"url": "https://renju24.com/api/v1/oauth2/web/yandex"
+			},
+			"android": {
+				"picture": "picture_yandex_android.png"
+				"url": "https://renju24.com/api/v1/oauth2/android/yandex"
+			}
+		},
+		{
+			"name": "github",
+			"web": {
+				"picture": "picture_github_web.png"
+				"url": "https://renju24.com/api/v1/oauth2/web/github"
+			},
+			"android": {
+				"picture": "picture_github_android.png"
+				"url": "https://renju24.com/api/v1/oauth2/android/github"
+			}
+		}
+	]
+}
+```
+#### Возможные ошибки
+```
+Код 100 (internal server error) Ошибка на стороне сервера (например, если база данных упала).
+```
 # Документация HTTP REST API
 ### Обработка ошибок от сервера
 Если API вернул HTTP статус код != 200, значит в теле ответа будет лежать объект ошибки в виде JSON:
@@ -84,7 +129,6 @@ HTTP REST API используется только для следующих з
 Код 417 (can't call yourself for a game) Пользователь пытается вызвать на игру самого себя.
 ```
 ### Регистрация
-
 ```POST https://renju24.com/api/v1/sign_up```
 #### Описание
 После успешной регистрации метод вернет токен, который нужно сохранить в мобильном приложении. В дальнейшем он потребуется для подключения к WebSocket серверу.
