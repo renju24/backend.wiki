@@ -22,7 +22,6 @@ HTTP REST API используется для следующих задач:
 1. Google
 2. Яндекс
 3. ВК
-4. GitHub
 
 #### Общая информация
 Вся логика авторизации происходит на стороне бекенда.
@@ -60,17 +59,6 @@ HTTP REST API используется для следующих задач:
 			"android": {
 				"image": "picture_yandex_android.png"
 				"url": "https://renju24.com/api/v1/oauth2/android/yandex"
-			}
-		},
-		{
-			"name": "github",
-			"web": {
-				"image": "picture_github_web.png"
-				"url": "https://renju24.com/api/v1/oauth2/web/github"
-			},
-			"android": {
-				"image": "picture_github_android.png"
-				"url": "https://renju24.com/api/v1/oauth2/android/github"
 			}
 		},
 		{
