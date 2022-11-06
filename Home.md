@@ -153,6 +153,7 @@ HTTP REST API используется для следующих задач:
 Код 403 (password is required)           Не прислали пароль.
 Код 404 (repeated_password is required)  Не прислали повторный пароль.
 Код 405 (invalid username length)        Невалидная длина username. Разрешено от 4 до 32 символов.
+Код 418 (invalid username character)     Username содержит недопустимые символы. Разрешены только латиница, цифры, "." и "_".
 Код 406 (invalid email)                  Невалидный email. Например, если не содержит символ @.
 Код 407 (invalid email length)           Невалидная длина email. Разрешено от 5 до 84 символов.
 Код 408 (invalid password length)        Невалидная длина пароля. Разрешено от 8 до 64 символов.
