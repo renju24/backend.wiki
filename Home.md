@@ -108,7 +108,7 @@ HTTP REST API используется для следующих задач:
 Код 403 (password is required)           Не прислали пароль.
 Код 404 (repeated_password is required)  Не прислали повторный пароль.
 Код 405 (invalid username length)        Невалидная длина username. Разрешено от 4 до 32 символов.
-Код 418 (invalid username character)     Username содержит недопустимые символы. Разрешены только латиница, цифры, "." и "_".
+Код 418 (invalid username character)     Username содержит недопустимые символы. Разрешены только латиница, 0-9, . и _.
 Код 406 (invalid email)                  Невалидный email. Например, если не содержит символ @.
 Код 407 (invalid email length)           Невалидная длина email. Разрешено от 5 до 84 символов.
 Код 408 (invalid password length)        Невалидная длина пароля. Разрешено от 8 до 64 символов.
@@ -145,26 +145,26 @@ HTTP REST API используется для следующих задач:
 ```
 #### Возможные ошибки
 ```
-Код 100 (internal server error)          Ошибка на стороне сервера (например, если база данных упала).
-Код 107 (bad request)                    Плохой запрос (ошибка на стороне фронта или мобильного приложения).
+Код 100 (internal server error)         Ошибка на стороне сервера (например, если база данных упала).
+Код 107 (bad request)                   Плохой запрос (ошибка на стороне фронта или мобильного приложения).
 
-Код 401 (username is required)           Не прислали username.
-Код 402 (email is required)              Не прислали email.
-Код 403 (password is required)           Не прислали пароль.
-Код 404 (repeated_password is required)  Не прислали повторный пароль.
-Код 405 (invalid username length)        Невалидная длина username. Разрешено от 4 до 32 символов.
-Код 418 (invalid username character)     Username содержит недопустимые символы. Разрешены только латиница, цифры, "." и "_".
-Код 406 (invalid email)                  Невалидный email. Например, если не содержит символ @.
-Код 407 (invalid email length)           Невалидная длина email. Разрешено от 5 до 84 символов.
-Код 408 (invalid password length)        Невалидная длина пароля. Разрешено от 8 до 64 символов.
-Код 409 (invalid password character)     Пароль содержит недопустимые символы. Разрешены только латиница и цифры.
-Код 410 (missing letter character)       Пароль должен содержать хотя бы одну букву.
-Код 411 (missing digit character)        Пароль должен содержать хотя бы одну цифру.
-Код 412 (passwords are not equal)        Пароли не совпадают.
-Код 413 (username is already taken)      Пользователь с таким username уже зарегистрирован.
-Код 414 (email is already taken)         Пользователь с таким email уже зарегистрирован.
-Код 415 (invalid credentials)            Неправильный пароль.
-Код 416 (user not found)                 Пользователь с таким логином не найден.
+Код 401 (username is required)          Не прислали username.
+Код 402 (email is required)             Не прислали email.
+Код 403 (password is required)          Не прислали пароль.
+Код 404 (repeated_password is required) Не прислали повторный пароль.
+Код 405 (invalid username length)       Невалидная длина username. Разрешено от 4 до 32 символов.
+Код 418 (invalid username character)    Username содержит недопустимые символы. Разрешены только латиница, 0-9, . и _.
+Код 406 (invalid email)                 Невалидный email. Например, если не содержит символ @.
+Код 407 (invalid email length)          Невалидная длина email. Разрешено от 5 до 84 символов.
+Код 408 (invalid password length)       Невалидная длина пароля. Разрешено от 8 до 64 символов.
+Код 409 (invalid password character)    Пароль содержит недопустимые символы. Разрешены только латиница и цифры.
+Код 410 (missing letter character)      Пароль должен содержать хотя бы одну букву.
+Код 411 (missing digit character)       Пароль должен содержать хотя бы одну цифру.
+Код 412 (passwords are not equal)       Пароли не совпадают.
+Код 413 (username is already taken)     Пользователь с таким username уже зарегистрирован.
+Код 414 (email is already taken)        Пользователь с таким email уже зарегистрирован.
+Код 415 (invalid credentials)           Неправильный пароль.
+Код 416 (user not found)                Пользователь с таким логином не найден.
 ```
 ### Авторизация
 ```POST https://renju24.com/api/v1/sign_in```
