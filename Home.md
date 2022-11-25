@@ -30,50 +30,51 @@ HTTP REST API используется для следующих задач:
 
 Когда пользователь перейдет по ссылке, запустится процесс авторизации и в случае успеха, произойдет редирект либо на сайт, либо в приложение.
 ### Получение доступных сервисов OAuth2 авторизации:
-```GET https://renju24.com/api/v1/oauth2/services```
+```GET https://renju24.com/api/v1/oauth2/<platform>/services```
 #### Описание
-Метод используется для получения доступных сервисов OAuth2 авторизации.
+Метод используется для получения доступных сервисов OAuth2 авторизации для конкретной платформы (web или android).
 
 Метод вернет картинку (иконку) сервиса и его URL, на который нужно перевести пользователя при клике на картинку.
 #### Ответ
+Пример ответа для ```GET https://renju24.com/api/v1/oauth2/web/services```
 ```json
-{
-	"services": [
-		{
-			"name": "google",
-			"web": {
-				"image": "picture_google_web.png"
-				"url": "https://renju24.com/api/v1/oauth2/web/google"
-			},
-			"android": {
-				"image": "picture_google_android.png"
-				"url": "https://renju24.com/api/v1/oauth2/android/google"
-			}
-		},
-		{
-			"name": "yandex",
-			"web": {
-				"image": "picture_yandex_web.png"
-				"url": "https://renju24.com/api/v1/oauth2/web/yandex"
-			},
-			"android": {
-				"image": "picture_yandex_android.png"
-				"url": "https://renju24.com/api/v1/oauth2/android/yandex"
-			}
-		},
-		{
-			"name": "vk",
-			"web": {
-				"image": "picture_vk_web.png"
-				"url": "https://renju24.com/api/v1/oauth2/web/vk"
-			},
-			"android": {
-				"image": "picture_vk_android.png"
-				"url": "https://renju24.com/api/v1/oauth2/android/vk"
-			}
-		},
-	]
-}
+[
+	{
+		"name": "google",
+		"image": "https:/renju24.com/assets/images/logos/google.svg",
+		"url": "https://renju24.com/api/v1/oauth2/web/google"
+	},
+	{
+		"name": "yandex",
+		"image": "https:/renju24.com/assets/images/logos/yandex.svg",
+		"url": "https://renju24.com/api/v1/oauth2/web/yandex"
+	},
+	{
+		"name": "vk",
+		"image": "https:/renju24.com/assets/images/logos/vk.svg",
+		"url": "https://renju24.com/api/v1/oauth2/android/yandex"
+	}
+]
+```
+Пример ответа для ```GET https://renju24.com/api/v1/oauth2/android/services```
+```json
+[
+	{
+		"name": "google",
+		"image": "https:/renju24.com/assets/images/logos/google.svg",
+		"url": "https://renju24.com/api/v1/oauth2/android/google"
+	},
+	{
+		"name": "yandex",
+		"image": "https:/renju24.com/assets/images/logos/yandex.svg",
+		"url": "https://renju24.com/api/v1/oauth2/android/yandex"
+	},
+	{
+		"name": "vk",
+		"image": "https:/renju24.com/assets/images/logos/vk.svg",
+		"url": "https://renju24.com/api/v1/oauth2/android/yandex"
+	}
+]
 ```
 # Документация HTTP REST API
 ### Обработка ошибок от сервера
