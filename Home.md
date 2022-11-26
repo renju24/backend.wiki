@@ -388,4 +388,5 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 Код 401 (username is required)           Не прислали username.
 Код 416 (user not found)                 Пользователь с таким username не найден.
 Код 417 (can't call yourself for a game) Пользователь пытается вызвать на игру самого себя.
+Код 419 (user is already playing a game) Пользователь уже играет партию, поэтому не может начать новую игру.
 ```
