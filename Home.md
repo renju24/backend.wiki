@@ -440,7 +440,7 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 ```
 **data** - необязательный объект, содержащий полезные данные.
 
-### События для топиков пользователя
+### События для топиков пользователя (канал user_<ID>)
 ```game_invitation``` - пришло приглашение на игру
 ```json
 {
@@ -450,5 +450,44 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 		"inviter": "username того, кто пригласил вас на игру",
 		"invited_at": "время приглашения"
 	}
+}
+```
+### События для топика игры (канал game_<ID>)
+```decline_game_invitation``` - от вашего приглашения отказались или истекло время ожидания соперника (1 минута)
+```json
+{
+	"event_type": "decline_game_invitation"
+}
+```
+```game_started``` - ваше приглашение приняли и игра началась.
+```json
+{
+	"event_type": "game_started"
+}
+```
+```move``` - новый ход в партии.
+```json
+{
+	"event_type": "move",
+	"data": {
+		"user_id": 1,
+		"x_coordinate": 0,
+		"y_coordinate": 14
+	}
+}
+```
+```game_ended_with_winner``` - игра закончилась с победителем.
+```json
+{
+	"event_type": "game_ended_with_winner",
+	"data": {
+		"winner_id": 1
+	}
+}
+```
+```game_ended_in_draw``` - игра закончилась без победителя (ничья).
+```json
+{
+	"event_type": "game_ended_in_draw"
 }
 ```
