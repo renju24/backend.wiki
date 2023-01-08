@@ -447,8 +447,7 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 	"event_type": "game_invitation",
 	"data": {
 		"game_id": 432,
-		"inviter": "username того, кто пригласил вас на игру",
-		"invited_at": "время приглашения"
+		"inviter": "username того, кто пригласил вас на игру"
 	}
 }
 ```
