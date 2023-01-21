@@ -438,18 +438,20 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 ```
 #### Возможные ошибки
 ```
-Код 100 (internal server error)                     Ошибка на стороне сервера (например, если база данных упала).
-Код 101 (unauthorized)                              Пользователь не авторизован. Нужно вернуть его на страницу входа.
-Код 103 (permission denied)                         Пользователь не имеет доступа к этой партии.
-Код 107 (bad request)                               Плохой запрос (ошибка на стороне фронта или мобильного приложения).
+Код 100 (internal server error) Ошибка на стороне сервера (например, если база данных упала).
+Код 101 (unauthorized)          Пользователь не авторизован. Нужно вернуть его на страницу входа.
+Код 103 (permission denied)     Пользователь не имеет доступа к этой партии.
+Код 107 (bad request)           Плохой запрос (ошибка на стороне фронта или мобильного приложения).
 
-Код 421 ("game not found")                          Игра не найдена.
-Код 422 ("game is not active")                      Игра больше не активна.
-Код 423 ("first move should be made by black user") Первый ход должны делать черные.
-Код 424 ("first move should be in board's center")  Первый ход должен быть в центр доски.
-Код 425 ("coordinates outside the board")           Координаты выходят за пределы доски.
-Код 426 ("field is already taken")                  Поле уже занято.
-Код 427 ("invalid turn")                            Не ваш ход.
+Код 421 ("game not found")                                Игра не найдена.
+Код 422 ("game is not active")                            Игра больше не активна.
+Код 423 ("first move should be made by black user")       Первый ход должны делать черные.
+Код 424 ("first move should be in board's center")        Первый ход должен быть в центр доски.
+Код 425 ("coordinates outside the board")                 Координаты выходят за пределы доски.
+Код 426 ("field is already taken")                        Поле уже занято.
+Код 427 ("invalid turn")                                  Не ваш ход.
+Код 428 ("black cannot make row of length 6 and greater") Черные не могут поставить в ряд 6 и более фишек.
+Код 429 ("black can make only 3x4 forks")                 Черные могут сделать только вилки 3x4.
 ```
 # События
 Все события имеют следующей вид JSON:
