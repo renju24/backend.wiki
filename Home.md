@@ -267,13 +267,13 @@ WebSocket API находится по адресу ```wss://renju24.com/connecti
 			"id": 1,
 			"black_username": "user1",
 			"white_username": "user4",
-			"winner": "user1"
+			"winner_username": "user1"
 		},
 		{
 			"id": 13843,
 			"black_username": "user4",
 			"white_username": "user3",
-			"winner": null
+			"winner_username": null
 		}
 	]
 }
